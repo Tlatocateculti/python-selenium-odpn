@@ -1,6 +1,6 @@
 Wymagania:
 
-pip install selenium selenium-wire setuptool
+pip install selenium selenium-wire setuptools
 
 w przypadku wersji MacOS 15.2:
 
